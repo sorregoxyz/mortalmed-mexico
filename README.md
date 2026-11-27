@@ -57,7 +57,7 @@ VS Code's Live Server also works (see Mexico entry 11 for why the page needs a f
 
 - **Categories:** `regulatory`, `clinical`, `advocacy`, `literature`.
 - **Enactments**, the cross-cutting lens filter: `licensed`, `legible`, `desired`, `material`, `contested`, plus `frame` for conceptual entries. An entry can carry several. Contested is not a separate life of the drug; it runs through all of them.
-- **Switzerland** uses the same model in `data/ch/`: 41 entries, 70 relations, 4 sites (Basel and Basel-Landschaft as the field site, Zurich and Solothurn as comparisons).
+- **Switzerland** uses the same model in `data/ch/`: 53 entries, 104 relations, 4 sites (Basel and Basel-Landschaft as the field site, Zurich and Solothurn as comparisons).
 - **Spain** uses the same model in `data/es/`: 42 entries, 62 relations, 3 sites (Barcelona as urban hub, Navarra or Asturias as rural site).
 - **Circulations:** `institutional`, `material`, `informational`, `scholarly`.
 - **Verification:** entries flagged `to_verify` carry a note on what still needs checking.
@@ -73,6 +73,7 @@ VS Code's Live Server also works (see Mexico entry 11 for why the page needs a f
 - `v0.1.0-state-of-the-art-1`: Mexico cartography and field diary (October 2026).
 - `v0.2.0-spain-exploration-1`: Spain field diary (November 2026).
 - `v0.3.0-switzerland-exploration-1`: Switzerland field diary (November 2026).
+- `v0.3.1-switzerland-german-sources`: twelve entries from German-language sources on the main controversies: federal non-regulation, leftover doses, the Zurich vote, costs and counts of foreign deaths, Altersfreitod, the German and Austrian contrast cases (November 2026).
 
 ## Repository layout
 
